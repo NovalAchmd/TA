@@ -1,0 +1,13 @@
+train: ../train/images
+val: ../valid/images
+test: ../test/images
+
+nc: 20
+names: ['AKU', 'APA', 'AYAH', 'BAIK', 'BANTU', 'DIA', 'JANGAN', 'KAKAK', 'KAMU', 'KAPAN', 'KEREN', 'KERJA', 'MAAF', 'MARAH', 'MINUM', 'RUMAH', 'SABAR', 'SEDIH', 'SENANG', 'SUKA']
+
+roboflow:
+  workspace: jarot
+  project: sign-language-bisindo-qdpec-0kwtg
+  version: 2
+  license: CC BY 4.0
+  url: https://app.roboflow.com/jarot/sign-language-bisindo-qdpec-0kwtg/2
